@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}SNS & Cloud Status — TalentRank AI{% endblock %}
+{% block header_title %}SNS Notifications &amp; AWS Readiness{% endblock %}
+
+{% block content %}
+<div class="dashboard-grid" style="align-items:start;">
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Runtime Mode &amp; AWS Integration</h2>
+        <div class="card-subtitle">Uses Boto3 default credential chain — zero hardcoded keys</div>
+      </div>
+      <span id="sys-mode-badge"></span>
+    </div>
+    <p id="sys-mode-reason" style="font-size:13.5px; color:var(--text-secondary); margin-bottom:14px;">Checking runtime status...</p>
+    <div style="display:flex; flex-direction:column; gap:8px; font-size:13px;">
+      <div><strong>AWS Region:</strong> <span class="mono" id="sys-region">—</span></div>
+      <div><strong>DynamoDB Tables:</strong> <span class="mono" id="sys-tables">—</span></div>
+      <div><strong>SNS Topic ARN:</strong> <span class="mono" id="sys-topic" style="word-break:break-all;">—</span></div>
+      <div><strong>Auth Mechanism:</strong> <span id="sys-auth">—</span></div>
+      <div><strong>Resume Parsers:</strong> <span id="sys-parsers">—</span></div>
+    </div>
+    <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
+      <button type="button" class="btn btn-danger btn-sm" id="reset-demo-btn" style="display:none;">Reset Demo Data</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Trigger Test SNS Notification</h2>
+        <div class="card-subtitle">Verify AWS SNS publish or local notification simulation</div>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px;">
+      <div class="form-group">
+        <label class="form-label" for="test-sns-message">Alert Message</label>
+        <input id="test-sns-message" type="text" class="form-control" placeholder="e.g. Hiring team digest ready for Senior Cloud Engineer">
+      </div>
+      <button type="button" class="btn btn-primary" id="send-test-sns-btn">Dispatch SNS Test Alert</button>
+      <div class="code-box">EC2 IAM Role: TalentRankEC2Role (Instance Profile)
+Policy File:  iam_policy.json (Least-Privilege)
+Allowed:      dynamodb:* (3 tables only), sns:Publish</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <div>
+      <h2 class="card-title">SNS Event &amp; Notification Log</h2>
+      <div class="card-subtitle">All resume parsing, stage transitions, and re-ranking alerts</div>
+    </div>
+    <select id="notif-filter-event" class="form-select" style="width:auto; min-width:220px;">
+      <option value="">All Event Types</option>
+      <option value="RESUME_UPLOADED_AND_RANKED">RESUME_UPLOADED_AND_RANKED</option>
+      <option value="CANDIDATE_SHORTLISTED">CANDIDATE_SHORTLISTED</option>
+      <option value="INTERVIEW_SCHEDULED">INTERVIEW_SCHEDULED</option>
+      <option value="CANDIDATE_HIRED">CANDIDATE_HIRED</option>
+      <option value="CANDIDATE_REJECTED">CANDIDATE_REJECTED</option>
+      <option value="JOB_CREATED">JOB_CREATED</option>
+      <option value="CANDIDATES_RERANKED">CANDIDATES_RERANKED</option>
+      <option value="TEST_ALERT">TEST_ALERT</option>
+    </select>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Timestamp</th>
+          <th>Event Type</th>
+          <th>Message</th>
+          <th>Delivery Mode</th>
+          <th>SNS Message ID</th>
+        </tr>
+      </thead>
+      <tbody id="notifications-tbody">
+        <tr><td colspan="5" class="empty-state">Loading notification logs...</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

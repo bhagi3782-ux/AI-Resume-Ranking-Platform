@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}AI Recruiter Assistant — TalentRank AI{% endblock %}
+{% block header_title %}AI Recruiter Assistant{% endblock %}
+
+{% block content %}
+<div class="chat-layout">
+  <div class="card chat-panel">
+    <div class="card-header" style="padding:16px 20px; border-bottom:1px solid var(--border); margin:0;">
+      <div>
+        <h2 class="card-title">Ask TalentRank AI</h2>
+        <div class="card-subtitle">Grounded in live candidate records, skill matches &amp; job requisitions</div>
+      </div>
+    </div>
+
+    <div class="chat-messages" id="chat-messages">
+      <div class="chat-bubble assistant">Hello! I am your TalentRank AI hiring assistant. Ask me to rank candidates, find specific AWS/ML skill matches, compare two applicants head-to-head, detect missing skills, or draft an interview invite.</div>
+    </div>
+
+    <form class="chat-input-bar" id="chat-form">
+      <input id="chat-input" type="text" class="form-control" placeholder="Ask e.g. 'Top 3 candidates for Senior Python Cloud Engineer' or 'Compare Aisha and Rohan'" autocomplete="off">
+      <button type="submit" class="btn btn-primary">Ask AI</button>
+    </form>
+  </div>
+
+  <div style="display:flex; flex-direction:column; gap:16px;">
+    <div class="card">
+      <h3 class="card-title" style="margin-bottom:10px;">Quick Prompts</h3>
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <button type="button" class="prompt-btn static-prompt">Top 3 candidates for Senior Python Cloud Engineer</button>
+        <button type="button" class="prompt-btn static-prompt">Find candidates with AWS and DynamoDB</button>
+        <button type="button" class="prompt-btn static-prompt">Compare Aisha Patel and Rohan Kulkarni</button>
+        <button type="button" class="prompt-btn static-prompt">What skills are missing across applicants?</button>
+        <button type="button" class="prompt-btn static-prompt">Show shortlisted candidates with over 4 years experience</button>
+        <button type="button" class="prompt-btn static-prompt">Draft an interview invite for Priya Sharma</button>
+        <button type="button" class="prompt-btn static-prompt">Give me a pipeline summary</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="card-title" style="margin-bottom:10px;">Suggested Follow-Ups</h3>
+      <div id="dynamic-suggestions" style="display:flex; flex-direction:column; gap:8px;">
+        <span class="form-hint">Follow-up prompts adapt automatically after each query.</span>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

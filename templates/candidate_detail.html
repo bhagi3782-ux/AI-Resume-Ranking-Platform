@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+{% block title %}Candidate Profile — TalentRank AI{% endblock %}
+{% block header_title %}Candidate Profile{% endblock %}
+
+{% block content %}
+<div id="detail-root" data-candidate-id="{{ candidate_id }}">
+  <div style="margin-bottom:14px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+    <a href="/candidates" class="btn btn-ghost btn-sm">← Back to Ranked Pool</a>
+    <div style="display:flex; gap:8px;">
+      <a id="detail-download-btn" href="#" class="btn btn-secondary btn-sm">Download Resume</a>
+      <button type="button" id="detail-delete-btn" class="btn btn-danger btn-sm">Delete Profile</button>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;">
+      <div>
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:6px;">
+          <h1 id="detail-name" style="font-size:24px;">Loading...</h1>
+          <span id="detail-status-badge"></span>
+        </div>
+        <p id="detail-meta" style="color:var(--text-secondary); font-size:14px; margin-bottom:10px;">—</p>
+        <p id="detail-summary" style="color:var(--text-primary); font-size:14px; max-width:700px;"></p>
+      </div>
+      <div class="score-hero-ring">
+        <div class="score-circle" id="detail-score-circle" style="--pct:0;">
+          <div class="score-circle-inner" id="detail-score-num">—</div>
+        </div>
+        <div>
+          <div style="font-size:12px; font-weight:700; color:var(--text-muted); text-transform:uppercase;">AI Match Score</div>
+          <div style="font-size:13px; color:var(--text-secondary); margin-top:4px;">Exp: <strong id="detail-exp">—</strong></div>
+          <div style="font-size:13px; color:var(--text-secondary);">Edu: <strong id="detail-edu">—</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="detail-grid">
+    <div style="display:flex; flex-direction:column; gap:18px;">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Score Breakdown &amp; Explainability</h2>
+        </div>
+        <div class="bar-chart" id="detail-breakdown" style="margin-bottom:18px;"></div>
+        <div class="form-grid-2">
+          <div>
+            <div class="form-label" style="margin-bottom:6px; color:var(--emerald);">Key Strengths</div>
+            <ul id="detail-strengths" style="margin:0; padding-left:18px; font-size:13.5px; color:var(--text-secondary);"></ul>
+          </div>
+          <div>
+            <div class="form-label" style="margin-bottom:6px; color:var(--rose);">Identified Gaps</div>
+            <ul id="detail-gaps" style="margin:0; padding-left:18px; font-size:13.5px; color:var(--text-secondary);"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Extracted Skills &amp; Certifications</h2>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:14px;">
+          <div>
+            <div class="form-label" style="margin-bottom:6px;">Matched Required Skills</div>
+            <div class="chip-group" id="detail-matched-skills"></div>
+          </div>
+          <div>
+            <div class="form-label" style="margin-bottom:6px;">Missing Required Skills</div>
+            <div class="chip-group" id="detail-missing-skills"></div>
+          </div>
+          <div>
+            <div class="form-label" style="margin-bottom:6px;">All Detected Resume Skills</div>
+            <div class="chip-group" id="detail-all-skills"></div>
+          </div>
+          <div>
+            <div class="form-label" style="margin-bottom:6px;">Certifications</div>
+            <div class="chip-group" id="detail-certs"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Parsed Resume Text</h2>
+            <div class="card-subtitle">Source: <span id="detail-source">—</span> · SHA-256 Prefix: <span class="mono" id="detail-hash">—</span></div>
+          </div>
+        </div>
+        <div class="resume-preview-box" id="detail-resume-text">Loading resume content...</div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:18px;">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Hiring Stage (Triggers SNS Alert)</h2>
+        </div>
+        <div style="display:flex; gap:10px;">
+          <select id="detail-status-select" class="form-select">
+            <option value="New">New</option>
+            <option value="Shortlisted">Shortlisted</option>
+            <option value="Interview">Interview</option>
+            <option value="Hired">Hired</option>
+            <option value="Rejected">Rejected</option>
+          </select>
+          <button type="button" id="detail-save-status" class="btn btn-primary">Update</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">Recruiter Evaluation Notes</h2>
+        </div>
+        <textarea id="detail-notes" class="form-textarea" placeholder="Add screening notes, interview feedback, or salary expectations..."></textarea>
+        <div style="margin-top:10px; display:flex; justify-content:flex-end;">
+          <button type="button" id="detail-save-notes" class="btn btn-secondary btn-sm">Save Notes</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Centralized Candidate History</h2>
+            <div class="card-subtitle">DynamoDB / local audit timeline &amp; SNS logs</div>
+          </div>
+        </div>
+        <div class="timeline" id="detail-history"></div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — TalentRank AI{% endblock %}
+{% block header_title %}Recruiter Dashboard{% endblock %}
+
+{% block content %}
+<section class="hero-card">
+  <div class="hero-copy">
+    <h1>Screen resumes in seconds with explainable AI ranking.</h1>
+    <p>Upload PDF, DOCX, or text resumes to automatically extract skills, compute weighted match scores against open requisitions, and trigger real-time AWS SNS hiring alerts.</p>
+    <div class="hero-actions">
+      <a href="/upload" class="btn btn-primary">Upload &amp; Parse Resume</a>
+      <a href="/assistant" class="btn btn-secondary">Ask AI Assistant</a>
+      <a href="/candidates" class="btn btn-ghost">Browse Ranked Pool →</a>
+    </div>
+  </div>
+  <div class="hero-media">
+    <img src="{{ url_for('static', filename='images/recruiting_hero.jpg') }}" alt="Isometric illustration of automated resume screening and candidate ranking">
+  </div>
+</section>
+
+<section class="kpi-grid" aria-label="Key Recruiting Metrics">
+  <div class="kpi-card">
+    <div class="kpi-label">Total Candidates</div>
+    <div class="kpi-value" id="kpi-total">—</div>
+    <div class="kpi-meta">Parsed &amp; centralized profiles</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Active Job Roles</div>
+    <div class="kpi-value" id="kpi-jobs">—</div>
+    <div class="kpi-meta">Open screening requisitions</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Shortlisted &amp; Advancing</div>
+    <div class="kpi-value" id="kpi-shortlisted">—</div>
+    <div class="kpi-meta">Shortlisted, Interview, or Hired</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Average Match Score</div>
+    <div class="kpi-value" id="kpi-avg">—</div>
+    <div class="kpi-meta">Weighted skills + experience fit</div>
+  </div>
+</section>
+
+<section class="dashboard-grid">
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">AI Match Score Distribution</h2>
+        <div class="card-subtitle">Spread of candidate scores across active roles</div>
+      </div>
+    </div>
+    <div class="bar-chart" id="score-chart"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Hiring Pipeline Stages</h2>
+        <div class="card-subtitle">Live candidate counts by screening stage</div>
+      </div>
+    </div>
+    <div class="bar-chart" id="pipeline-chart"></div>
+  </div>
+</section>
+
+<section class="main-split">
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Top-Ranked Candidates</h2>
+        <div class="card-subtitle">Highest AI match scores across all requisitions</div>
+      </div>
+      <a href="/candidates" class="btn btn-secondary btn-sm">View All</a>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Candidate</th>
+            <th class="hide-mobile">Target Role</th>
+            <th>Match Score</th>
+            <th>Stage</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="top-candidates-body">
+          <tr><td colspan="5" class="empty-state">Loading ranked candidates...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Recent SNS Activity</h2>
+        <div class="card-subtitle">Real-time event audit &amp; hiring alerts</div>
+      </div>
+      <a href="/notifications" class="btn btn-ghost btn-sm">All Logs</a>
+    </div>
+    <div class="timeline" id="dashboard-sns-feed">
+      <div class="empty-state">Loading notification stream...</div>
+    </div>
+  </div>
+</section>
+{% endblock %}

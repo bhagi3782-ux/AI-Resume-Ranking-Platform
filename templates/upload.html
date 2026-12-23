@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block title %}Upload & Parse Resume — TalentRank AI{% endblock %}
+{% block header_title %}Upload &amp; Parse Resume{% endblock %}
+
+{% block content %}
+<div class="main-split" style="align-items:start;">
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Screen a New Resume</h2>
+        <div class="card-subtitle">Automatically extracts contact info, skills, experience, education &amp; certifications</div>
+      </div>
+      <button type="button" class="btn btn-secondary btn-sm" id="load-sample-btn">Load Sample Resume</button>
+    </div>
+
+    <form id="upload-form" style="display:flex; flex-direction:column; gap:16px;">
+      <div class="form-group">
+        <label class="form-label" for="upload-job-select">Target Job Requisition *</label>
+        <select id="upload-job-select" class="form-select" required>
+          <option value="">Loading open job roles...</option>
+        </select>
+      </div>
+
+      <div class="form-grid-3" style="align-items:end;">
+        <div class="form-group">
+          <label class="form-label" for="upload-name">Candidate Name</label>
+          <input id="upload-name" type="text" class="form-control" placeholder="Auto-detected (optional)">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="upload-email">Email Address</label>
+          <input id="upload-email" type="email" class="form-control" placeholder="Auto-detected (optional)">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="upload-source">Source</label>
+          <select id="upload-source" class="form-select">
+            <option value="Direct Upload">Direct Upload</option>
+            <option value="Portal Upload">Portal Upload</option>
+            <option value="Referral">Referral</option>
+            <option value="LinkedIn Import">LinkedIn Import</option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-upload-tab="file">Upload File (PDF / DOCX / TXT)</button>
+          <button type="button" class="tab-btn" data-upload-tab="text">Paste Resume Text</button>
+        </div>
+
+        <div id="upload-panel-file">
+          <div class="dropzone" id="resume-dropzone">
+            <div class="dropzone-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </div>
+            <div class="dropzone-title">Drop resume here or click to browse</div>
+            <div class="dropzone-sub">Supports PDF, DOCX, TXT, and MD files up to 5 MB</div>
+            <div class="file-selected-banner" id="selected-file-banner" style="display:none;"></div>
+            <input type="file" id="resume-file-input" accept=".pdf,.docx,.txt,.md" hidden>
+          </div>
+        </div>
+
+        <div id="upload-panel-text" style="display:none;">
+          <label class="form-label" for="upload-resume-text" style="display:block; margin-bottom:6px;">Raw Resume Content</label>
+          <textarea id="upload-resume-text" class="form-textarea" style="min-height:220px; font-family:var(--font-mono); font-size:13px;" placeholder="Paste full resume text including contact details, skills, experience, education, and certifications..."></textarea>
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; padding-top:4px;">
+        <span class="form-hint">Scoring weights: Skills 50% · Experience 25% · Education 15% · Keywords 10%</span>
+        <button type="submit" class="btn btn-primary" id="upload-submit-btn">Analyze &amp; Rank Resume</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <h2 class="card-title">Instant AI Scorecard</h2>
+        <div class="card-subtitle">Real-time parsing preview &amp; SNS dispatch result</div>
+      </div>
+    </div>
+    <div id="upload-result-panel">
+      <div class="empty-state" style="padding:48px 18px;">
+        <p style="font-weight:600; color:var(--text-secondary); margin-bottom:6px;">No resume analyzed yet in this session</p>
+        <p style="font-size:13px;">Upload a file or click <strong>Load Sample Resume</strong> to inspect the extracted skills, weighted score breakdown, and automated SNS alert.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

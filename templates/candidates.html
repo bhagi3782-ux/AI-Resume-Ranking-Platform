@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% block title %}Candidates — TalentRank AI{% endblock %}
+{% block header_title %}Ranked Candidates Pool{% endblock %}
+
+{% block content %}
+<div class="card">
+  <div class="card-header">
+    <div>
+      <h2 class="card-title">Filter &amp; Compare Candidates</h2>
+      <div class="card-subtitle" id="candidates-count-label">Loading candidates...</div>
+    </div>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <button type="button" class="btn btn-secondary btn-sm" id="compare-open-btn" disabled>Compare (0)</button>
+      <a href="/api/candidates/export" class="btn btn-secondary btn-sm">Export CSV</a>
+      <a href="/upload" class="btn btn-primary btn-sm">+ Upload Resume</a>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <div class="form-group">
+      <label class="form-label" for="filter-q">Search Name, Skill, Location</label>
+      <input id="filter-q" type="search" class="form-control" placeholder="e.g. DynamoDB, Bengaluru, Priya...">
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="filter-job">Job Requisition</label>
+      <select id="filter-job" class="form-select">
+        <option value="">All Job Roles</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="filter-status">Pipeline Stage</label>
+      <select id="filter-status" class="form-select">
+        <option value="All">All Stages</option>
+        <option value="New">New</option>
+        <option value="Shortlisted">Shortlisted</option>
+        <option value="Interview">Interview</option>
+        <option value="Hired">Hired</option>
+        <option value="Rejected">Rejected</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="filter-min-score">Min Score</label>
+      <select id="filter-min-score" class="form-select">
+        <option value="0">Any Score</option>
+        <option value="50">50%+</option>
+        <option value="70">70%+</option>
+        <option value="85">85%+</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="filter-sort">Sort By</label>
+      <select id="filter-sort" class="form-select">
+        <option value="score_desc">Match Score (High → Low)</option>
+        <option value="score_asc">Match Score (Low → High)</option>
+        <option value="exp_desc">Experience (High → Low)</option>
+        <option value="newest">Most Recent</option>
+        <option value="name_asc">Name (A → Z)</option>
+      </select>
+    </div>
+    <button type="button" class="btn btn-ghost btn-sm" id="filter-reset-btn" style="height:38px;">Reset</button>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:36px;"></th>
+          <th>Candidate</th>
+          <th class="hide-mobile">Role &amp; Profile</th>
+          <th>Match Score</th>
+          <th class="hide-mobile">Top Matched Skills</th>
+          <th>Stage (Auto SNS)</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="candidates-table-body">
+        <tr><td colspan="7" class="empty-state">Loading ranked candidates...</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Side-by-Side Comparison Modal -->
+<div class="modal-backdrop" id="compare-modal" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+  <div class="modal wide">
+    <div class="modal-header">
+      <h3 id="compare-modal-title">Candidate Side-by-Side Comparison</h3>
+      <button type="button" class="btn btn-ghost btn-sm" onclick="closeModal('compare-modal')">Close</button>
+    </div>
+    <div class="modal-body">
+      <div id="compare-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:14px;"></div>
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn btn-secondary" onclick="closeModal('compare-modal')">Done</button>
+    </div>
+  </div>
+</div>
+{% endblock %}

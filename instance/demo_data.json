@@ -1,0 +1,1135 @@
+{
+  "jobs": [
+    {
+      "job_id": "JOB-1001",
+      "title": "Senior Python Cloud Engineer",
+      "department": "Platform Engineering",
+      "location": "Bengaluru (Hybrid)",
+      "employment_type": "Full-time",
+      "required_skills": [
+        "Python",
+        "Flask",
+        "AWS",
+        "Amazon DynamoDB",
+        "REST APIs",
+        "Docker",
+        "Linux"
+      ],
+      "preferred_skills": [
+        "Boto3",
+        "Amazon SNS",
+        "AWS IAM",
+        "Terraform",
+        "CI/CD",
+        "PostgreSQL"
+      ],
+      "min_experience": 4,
+      "education_level": "Bachelor's",
+      "description": "Architect and build scalable AWS-backed Python APIs, DynamoDB data pipelines, event-driven SNS notifications, and secure EC2/containerized microservices.",
+      "status": "Open",
+      "created_at": "2026-11-28T09:00:00Z",
+      "updated_at": "2026-12-12T11:30:00Z"
+    },
+    {
+      "job_id": "JOB-1002",
+      "title": "Applied ML & NLP Engineer",
+      "department": "AI Systems",
+      "location": "Hyderabad (Hybrid)",
+      "employment_type": "Full-time",
+      "required_skills": [
+        "Python",
+        "Machine Learning",
+        "NLP",
+        "PyTorch",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "preferred_skills": [
+        "LLMs",
+        "Deep Learning",
+        "FastAPI",
+        "AWS",
+        "Docker",
+        "Pandas"
+      ],
+      "min_experience": 3,
+      "education_level": "Master's",
+      "description": "Develop resume parsing, semantic matching, and intelligent ranking pipelines using modern NLP, embeddings, and production ML serving on cloud infrastructure.",
+      "status": "Open",
+      "created_at": "2026-12-01T10:15:00Z",
+      "updated_at": "2026-12-14T14:20:00Z"
+    },
+    {
+      "job_id": "JOB-1003",
+      "title": "Full-Stack Product Engineer",
+      "department": "Recruiting SaaS",
+      "location": "Pune (Remote OK)",
+      "employment_type": "Full-time",
+      "required_skills": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "React",
+        "Python",
+        "REST APIs",
+        "Git"
+      ],
+      "preferred_skills": [
+        "TypeScript",
+        "Flask",
+        "PostgreSQL",
+        "AWS",
+        "Testing",
+        "UI/UX Design"
+      ],
+      "min_experience": 2,
+      "education_level": "Bachelor's",
+      "description": "Own responsive recruiter dashboards, interactive filtering interfaces, real-time candidate timelines, and accessible workflow experiences from API to browser.",
+      "status": "Open",
+      "created_at": "2026-12-04T08:45:00Z",
+      "updated_at": "2026-12-16T09:10:00Z"
+    },
+    {
+      "job_id": "JOB-1004",
+      "title": "DevOps & AWS Security Specialist",
+      "department": "Cloud Infrastructure",
+      "location": "Mumbai (On-site)",
+      "employment_type": "Full-time",
+      "required_skills": [
+        "AWS",
+        "AWS IAM",
+        "Amazon EC2",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Linux",
+        "Terraform"
+      ],
+      "preferred_skills": [
+        "Cybersecurity",
+        "Monitoring",
+        "Python",
+        "Amazon S3",
+        "Amazon SNS"
+      ],
+      "min_experience": 5,
+      "education_level": "Bachelor's",
+      "description": "Enforce least-privilege IAM instance profiles, harden EC2 deployments, automate infrastructure via Terraform, and maintain reliable observability stacks.",
+      "status": "Open",
+      "created_at": "2026-12-06T12:00:00Z",
+      "updated_at": "2026-12-18T15:05:00Z"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "CND-1001",
+      "full_name": "Aisha Patel",
+      "email": "aisha.patel@example.com",
+      "phone": "+91 98450 11234",
+      "location": "Bengaluru",
+      "job_id": "JOB-1001",
+      "job_title": "Senior Python Cloud Engineer",
+      "status": "Shortlisted",
+      "match_score": 93.5,
+      "score_breakdown": {
+        "skills": 100.0,
+        "experience": 96.0,
+        "education": 100.0,
+        "keywords": 45.3
+      },
+      "matched_skills": [
+        "Python",
+        "Flask",
+        "AWS",
+        "Amazon DynamoDB",
+        "REST APIs",
+        "Docker",
+        "Linux"
+      ],
+      "missing_skills": [],
+      "preferred_matched": [
+        "Boto3",
+        "Amazon SNS",
+        "AWS IAM",
+        "Terraform",
+        "CI/CD",
+        "PostgreSQL"
+      ],
+      "extracted_skills": [
+        "Python",
+        "Flask",
+        "FastAPI",
+        "PostgreSQL",
+        "AWS",
+        "Amazon EC2",
+        "Amazon DynamoDB",
+        "Amazon SNS",
+        "AWS IAM",
+        "Terraform",
+        "Docker",
+        "CI/CD",
+        "Linux",
+        "Git",
+        "REST APIs",
+        "Microservices",
+        "Boto3",
+        "System Design"
+      ],
+      "experience_years": 6.0,
+      "education": "Master's (M.Tech)",
+      "certifications": [
+        "AWS Certified Solutions Architect",
+        "AWS Certified Developer"
+      ],
+      "summary": "Strong Match (93.5%) for Senior Python Cloud Engineer. Aisha Patel brings 6 yrs experience, Master's (M.Tech), and 7/7 required skills.",
+      "strengths": [
+        "Matches 100% of required core skills (7/7).",
+        "Bonus preferred skills: Boto3, Amazon SNS, AWS IAM, Terraform.",
+        "Exceeds or meets experience bar (6.0 yrs vs 4 yrs required).",
+        "Holds verified certifications: AWS Certified Solutions Architect, AWS Certified Developer."
+      ],
+      "gaps": [
+        "No major gaps identified against this job requisition."
+      ],
+      "resume_filename": "aisha_patel_cloud_resume.txt",
+      "stored_filename": "",
+      "resume_hash": "3546fa9c8d4a478a",
+      "resume_text": "Aisha Patel\nBengaluru, India | aisha.patel@example.com | +91 98450 11234\nSenior Backend & AWS Engineer with 6+ years of experience building scalable REST APIs and event-driven cloud systems.\nEducation: M.Tech in Computer Science, IIIT Bangalore (2019)\nCertifications: AWS Certified Solutions Architect, AWS Certified Developer\nSkills: Python, Flask, FastAPI, Boto3, AWS, Amazon EC2, Amazon DynamoDB, Amazon SNS, AWS IAM, Docker, Terraform, Linux, CI/CD, PostgreSQL, REST APIs, Git, Microservices, System Design\nExperience: Designed multi-region DynamoDB tables and SNS alert pipelines on EC2 using least-privilege IAM instance profiles processing 40k+ documents daily.",
+      "notes": "Strong AWS IAM and DynamoDB production experience. Recommended for technical round.",
+      "source": "Portal Upload",
+      "created_at": "2026-12-15T10:12:00Z",
+      "updated_at": "2026-12-15T10:12:00Z"
+    },
+    {
+      "candidate_id": "CND-1002",
+      "full_name": "Rohan Kulkarni",
+      "email": "rohan.kulkarni@example.com",
+      "phone": "+91 97650 88421",
+      "location": "Pune",
+      "job_id": "JOB-1001",
+      "job_title": "Senior Python Cloud Engineer",
+      "status": "Interview",
+      "match_score": 84.2,
+      "score_breakdown": {
+        "skills": 87.5,
+        "experience": 92.0,
+        "education": 92.0,
+        "keywords": 36.3
+      },
+      "matched_skills": [
+        "Python",
+        "Flask",
+        "AWS",
+        "Amazon DynamoDB",
+        "REST APIs",
+        "Docker",
+        "Linux"
+      ],
+      "missing_skills": [],
+      "preferred_matched": [
+        "Boto3",
+        "CI/CD",
+        "PostgreSQL"
+      ],
+      "extracted_skills": [
+        "Python",
+        "Flask",
+        "PostgreSQL",
+        "Redis",
+        "AWS",
+        "Amazon EC2",
+        "Amazon S3",
+        "Amazon DynamoDB",
+        "Docker",
+        "CI/CD",
+        "Linux",
+        "Git",
+        "REST APIs",
+        "Microservices",
+        "Serverless",
+        "Boto3",
+        "Agile"
+      ],
+      "experience_years": 5.0,
+      "education": "Bachelor's (B.E.)",
+      "certifications": [
+        "AWS Certified Cloud Practitioner"
+      ],
+      "summary": "Strong Match (84.2%) for Senior Python Cloud Engineer. Rohan Kulkarni brings 5 yrs experience, Bachelor's (B.E.), and 7/7 required skills.",
+      "strengths": [
+        "Matches 100% of required core skills (7/7).",
+        "Bonus preferred skills: Boto3, CI/CD, PostgreSQL.",
+        "Exceeds or meets experience bar (5.0 yrs vs 4 yrs required).",
+        "Holds verified certifications: AWS Certified Cloud Practitioner."
+      ],
+      "gaps": [
+        "No major gaps identified against this job requisition."
+      ],
+      "resume_filename": "rohan_kulkarni_backend.txt",
+      "stored_filename": "",
+      "resume_hash": "781e0faa2b9934b7",
+      "resume_text": "Rohan Kulkarni\nPune, India | rohan.kulkarni@example.com | +91 97650 88421\nCloud Python Developer with 5 years experience delivering production Flask microservices and AWS serverless workflows.\nEducation: B.E. in Information Technology, Pune University (2020)\nCertifications: AWS Certified Cloud Practitioner\nSkills: Python, Flask, AWS, Boto3, Amazon DynamoDB, Amazon S3, Docker, Linux, REST APIs, PostgreSQL, Redis, Git, CI/CD, Testing, Agile\nExperience: Migrated legacy monoliths to containerized Flask apps on EC2, cutting latency by 42%.",
+      "notes": "System design interview scheduled for Friday 11:00 AM IST.",
+      "source": "Referral",
+      "created_at": "2026-12-16T07:40:00Z",
+      "updated_at": "2026-12-16T07:40:00Z"
+    },
+    {
+      "candidate_id": "CND-1003",
+      "full_name": "Karthik Nair",
+      "email": "karthik.nair@example.com",
+      "phone": "+91 94470 55312",
+      "location": "Kochi",
+      "job_id": "JOB-1001",
+      "job_title": "Senior Python Cloud Engineer",
+      "status": "New",
+      "match_score": 65.4,
+      "score_breakdown": {
+        "skills": 68.5,
+        "experience": 63.8,
+        "education": 92.0,
+        "keywords": 13.7
+      },
+      "matched_skills": [
+        "Python",
+        "Flask",
+        "AWS",
+        "REST APIs",
+        "Docker",
+        "Linux"
+      ],
+      "missing_skills": [
+        "Amazon DynamoDB"
+      ],
+      "preferred_matched": [
+        "PostgreSQL"
+      ],
+      "extracted_skills": [
+        "Python",
+        "Flask",
+        "Django",
+        "HTML5",
+        "CSS3",
+        "PostgreSQL",
+        "MySQL",
+        "AWS",
+        "Docker",
+        "Linux",
+        "Git",
+        "REST APIs"
+      ],
+      "experience_years": 3.0,
+      "education": "Bachelor's (B.Tech)",
+      "certifications": [],
+      "summary": "Partial Fit (65.4%) for Senior Python Cloud Engineer. Karthik Nair brings 3 yrs experience, Bachelor's (B.Tech), and 6/7 required skills.",
+      "strengths": [
+        "Matches 6/7 required skills: Python, Flask, AWS, REST APIs, Docker.",
+        "Bonus preferred skills: PostgreSQL."
+      ],
+      "gaps": [
+        "Missing required skills: Amazon DynamoDB.",
+        "Below minimum experience (3.0 yrs vs 4 yrs required)."
+      ],
+      "resume_filename": "karthik_nair_python.txt",
+      "stored_filename": "",
+      "resume_hash": "89655e310c72be5e",
+      "resume_text": "Karthik Nair\nKochi, India | karthik.nair@example.com | +91 94470 55312\nSoftware Engineer with 3 years of experience building web applications and REST APIs in Python.\nEducation: B.Tech in Computer Science, NIT Calicut (2022)\nSkills: Python, Django, Flask, MySQL, PostgreSQL, Docker, Linux, REST APIs, Git, HTML5, CSS3, AWS\nExperience: Developed internal HR analytics endpoints and automated batch CSV processing jobs.",
+      "notes": "Solid Python fundamentals; needs deeper DynamoDB & IAM verification.",
+      "source": "Direct Upload",
+      "created_at": "2026-12-19T14:22:00Z",
+      "updated_at": "2026-12-19T14:22:00Z"
+    },
+    {
+      "candidate_id": "CND-1004",
+      "full_name": "Priya Sharma",
+      "email": "priya.sharma@example.com",
+      "phone": "+91 99890 22109",
+      "location": "Hyderabad",
+      "job_id": "JOB-1002",
+      "job_title": "Applied ML & NLP Engineer",
+      "status": "Shortlisted",
+      "match_score": 88.2,
+      "score_breakdown": {
+        "skills": 100.0,
+        "experience": 94.0,
+        "education": 92.0,
+        "keywords": 9.0
+      },
+      "matched_skills": [
+        "Python",
+        "Machine Learning",
+        "NLP",
+        "PyTorch",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "missing_skills": [],
+      "preferred_matched": [
+        "LLMs",
+        "Deep Learning",
+        "FastAPI",
+        "AWS",
+        "Docker",
+        "Pandas"
+      ],
+      "extracted_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "AWS",
+        "Docker",
+        "Git",
+        "REST APIs",
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "LLMs",
+        "PyTorch",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy"
+      ],
+      "experience_years": 4.5,
+      "education": "Master's Degree",
+      "certifications": [
+        "AWS Certified Machine Learning"
+      ],
+      "summary": "Strong Match (88.2%) for Applied ML & NLP Engineer. Priya Sharma brings 4.5 yrs experience, Master's Degree, and 6/6 required skills.",
+      "strengths": [
+        "Matches 100% of required core skills (6/6).",
+        "Bonus preferred skills: LLMs, Deep Learning, FastAPI, AWS.",
+        "Exceeds or meets experience bar (4.5 yrs vs 3 yrs required).",
+        "Holds verified certifications: AWS Certified Machine Learning."
+      ],
+      "gaps": [
+        "No major gaps identified against this job requisition."
+      ],
+      "resume_filename": "priya_sharma_ml_nlp.txt",
+      "stored_filename": "",
+      "resume_hash": "c9444b3a8b32052a",
+      "resume_text": "Priya Sharma\nHyderabad, India | priya.sharma@example.com | +91 99890 22109\nApplied ML & NLP Engineer with 4.5 years experience designing information extraction, document classification, and LLM/RAG ranking systems.\nEducation: Master's in Data Science, University of Hyderabad (2021)\nCertifications: AWS Certified Machine Learning\nSkills: Python, Machine Learning, Deep Learning, NLP, LLMs, PyTorch, Scikit-learn, Pandas, NumPy, SQL, FastAPI, Docker, AWS, REST APIs, Git\nExperience: Built automated resume parsing models achieving 94% skill extraction F1 score deployed on AWS with sub-300ms inference.",
+      "notes": "Published NLP work on resume entity extraction; strong match for ranking engine.",
+      "source": "Portal Upload",
+      "created_at": "2026-12-15T16:05:00Z",
+      "updated_at": "2026-12-15T16:05:00Z"
+    },
+    {
+      "candidate_id": "CND-1005",
+      "full_name": "Vikram Desai",
+      "email": "vikram.desai@example.com",
+      "phone": "+91 98800 44329",
+      "location": "Bengaluru",
+      "job_id": "JOB-1002",
+      "job_title": "Applied ML & NLP Engineer",
+      "status": "Interview",
+      "match_score": 82.6,
+      "score_breakdown": {
+        "skills": 91.7,
+        "experience": 92.0,
+        "education": 92.0,
+        "keywords": 0.0
+      },
+      "matched_skills": [
+        "Python",
+        "Machine Learning",
+        "NLP",
+        "PyTorch",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "missing_skills": [],
+      "preferred_matched": [
+        "LLMs",
+        "AWS",
+        "Docker",
+        "Pandas"
+      ],
+      "extracted_skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Amazon S3",
+        "Docker",
+        "Machine Learning",
+        "NLP",
+        "LLMs",
+        "PyTorch",
+        "TensorFlow",
+        "Scikit-learn",
+        "Pandas",
+        "Airflow"
+      ],
+      "experience_years": 4.0,
+      "education": "Master's (M.Sc)",
+      "certifications": [],
+      "summary": "Strong Match (82.6%) for Applied ML & NLP Engineer. Vikram Desai brings 4 yrs experience, Master's (M.Sc), and 6/6 required skills.",
+      "strengths": [
+        "Matches 100% of required core skills (6/6).",
+        "Bonus preferred skills: LLMs, AWS, Docker, Pandas.",
+        "Exceeds or meets experience bar (4.0 yrs vs 3 yrs required)."
+      ],
+      "gaps": [
+        "No major gaps identified against this job requisition."
+      ],
+      "resume_filename": "vikram_desai_ai.txt",
+      "stored_filename": "",
+      "resume_hash": "bf241e4e041374b8",
+      "resume_text": "Vikram Desai\nBengaluru, India | vikram.desai@example.com | +91 98800 44329\nMachine Learning Engineer with 4 years of experience in NLP pipelines and recommendation engines.\nEducation: M.Sc in Artificial Intelligence (2021)\nSkills: Python, Machine Learning, NLP, PyTorch, TensorFlow, Scikit-learn, LLMs, Pandas, SQL, Docker, AWS, Amazon S3, Airflow\nExperience: Engineered candidate-job similarity ranking pipelines reducing manual recruiter screening by 60%.",
+      "notes": "Strong PyTorch and RAG background; checking production SQL depth.",
+      "source": "LinkedIn Import",
+      "created_at": "2026-12-17T09:50:00Z",
+      "updated_at": "2026-12-17T09:50:00Z"
+    },
+    {
+      "candidate_id": "CND-1006",
+      "full_name": "Neha Verma",
+      "email": "neha.verma@example.com",
+      "phone": "+91 98220 77810",
+      "location": "Pune",
+      "job_id": "JOB-1003",
+      "job_title": "Full-Stack Product Engineer",
+      "status": "Shortlisted",
+      "match_score": 85.7,
+      "score_breakdown": {
+        "skills": 95.8,
+        "experience": 96.0,
+        "education": 92.0,
+        "keywords": 0.0
+      },
+      "matched_skills": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "React",
+        "Python",
+        "REST APIs",
+        "Git"
+      ],
+      "missing_skills": [],
+      "preferred_matched": [
+        "TypeScript",
+        "Flask",
+        "PostgreSQL",
+        "AWS",
+        "UI/UX Design"
+      ],
+      "extracted_skills": [
+        "Python",
+        "Flask",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML5",
+        "CSS3",
+        "PostgreSQL",
+        "AWS",
+        "Docker",
+        "Git",
+        "REST APIs",
+        "Agile",
+        "UI/UX Design"
+      ],
+      "experience_years": 4.0,
+      "education": "Bachelor's (B.Tech)",
+      "certifications": [],
+      "summary": "Strong Match (85.7%) for Full-Stack Product Engineer. Neha Verma brings 4 yrs experience, Bachelor's (B.Tech), and 7/7 required skills.",
+      "strengths": [
+        "Matches 100% of required core skills (7/7).",
+        "Bonus preferred skills: TypeScript, Flask, PostgreSQL, AWS.",
+        "Exceeds or meets experience bar (4.0 yrs vs 2 yrs required)."
+      ],
+      "gaps": [
+        "No major gaps identified against this job requisition."
+      ],
+      "resume_filename": "neha_verma_fullstack.txt",
+      "stored_filename": "",
+      "resume_hash": "ccb2634cb53a7fbe",
+      "resume_text": "Neha Verma\nPune, India | neha.verma@example.com | +91 98220 77810\nFull-Stack Engineer with 4 years of experience crafting responsive web interfaces and Flask APIs.\nEducation: B.Tech in Software Engineering, VIT Vellore (2021)\nSkills: JavaScript, TypeScript, React, HTML5, CSS3, Python, Flask, PostgreSQL, REST APIs, Git, Testing, UI/UX Design, AWS, Docker, Agile\nExperience: Led frontend architecture for a SaaS analytics dashboard serving 12,000 weekly recruiters.",
+      "notes": "Excellent portfolio of recruiting dashboards and accessible responsive UI.",
+      "source": "Direct Upload",
+      "created_at": "2026-12-18T11:15:00Z",
+      "updated_at": "2026-12-18T11:15:00Z"
+    },
+    {
+      "candidate_id": "CND-1007",
+      "full_name": "Arjun Mehta",
+      "email": "arjun.mehta@example.com",
+      "phone": "+91 98200 66543",
+      "location": "Mumbai",
+      "job_id": "JOB-1003",
+      "job_title": "Full-Stack Product Engineer",
+      "status": "Hired",
+      "match_score": 84.6,
+      "score_breakdown": {
+        "skills": 91.7,
+        "experience": 100.0,
+        "education": 92.0,
+        "keywords": 0.0
+      },
+      "matched_skills": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "React",
+        "Python",
+        "REST APIs",
+        "Git"
+      ],
+      "missing_skills": [],
+      "preferred_matched": [
+        "TypeScript",
+        "Flask",
+        "PostgreSQL",
+        "AWS"
+      ],
+      "extracted_skills": [
+        "Python",
+        "Flask",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "HTML5",
+        "CSS3",
+        "PostgreSQL",
+        "AWS",
+        "Git",
+        "REST APIs",
+        "Agile",
+        "Communication"
+      ],
+      "experience_years": 5.0,
+      "education": "Bachelor's (B.E.)",
+      "certifications": [],
+      "summary": "Strong Match (84.6%) for Full-Stack Product Engineer. Arjun Mehta brings 5 yrs experience, Bachelor's (B.E.), and 7/7 required skills.",
+      "strengths": [
+        "Matches 100% of required core skills (7/7).",
+        "Bonus preferred skills: TypeScript, Flask, PostgreSQL, AWS.",
+        "Exceeds or meets experience bar (5.0 yrs vs 2 yrs required)."
+      ],
+      "gaps": [
+        "No major gaps identified against this job requisition."
+      ],
+      "resume_filename": "arjun_mehta_product_eng.txt",
+      "stored_filename": "",
+      "resume_hash": "55ad09242a721aa7",
+      "resume_text": "Arjun Mehta\nMumbai, India | arjun.mehta@example.com | +91 98200 66543\nProduct-minded Full-Stack Developer with 5 years experience shipping React, Python, and AWS apps.\nEducation: B.E. in Computer Engineering (2020)\nSkills: JavaScript, TypeScript, React, Next.js, HTML5, CSS3, Python, Flask, PostgreSQL, REST APIs, Git, Testing, AWS, Communication, Agile\nExperience: Owned end-to-end applicant tracking workflows, filter panels, and audit logs.",
+      "notes": "Offer accepted. Onboarding scheduled for January 2027.",
+      "source": "Referral",
+      "created_at": "2026-12-10T13:30:00Z",
+      "updated_at": "2026-12-10T13:30:00Z"
+    },
+    {
+      "candidate_id": "CND-1008",
+      "full_name": "Siddharth Rao",
+      "email": "siddharth.rao@example.com",
+      "phone": "+91 98190 33118",
+      "location": "Mumbai",
+      "job_id": "JOB-1004",
+      "job_title": "DevOps & AWS Security Specialist",
+      "status": "Shortlisted",
+      "match_score": 91.0,
+      "score_breakdown": {
+        "skills": 100.0,
+        "experience": 96.0,
+        "education": 92.0,
+        "keywords": 31.7
+      },
+      "matched_skills": [
+        "AWS",
+        "AWS IAM",
+        "Amazon EC2",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Linux",
+        "Terraform"
+      ],
+      "missing_skills": [],
+      "preferred_matched": [
+        "Cybersecurity",
+        "Monitoring",
+        "Python",
+        "Amazon S3",
+        "Amazon SNS"
+      ],
+      "extracted_skills": [
+        "Python",
+        "AWS",
+        "Amazon EC2",
+        "Amazon S3",
+        "Amazon SNS",
+        "AWS IAM",
+        "Terraform",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Linux",
+        "Git",
+        "Cybersecurity",
+        "Monitoring",
+        "Communication"
+      ],
+      "experience_years": 7.0,
+      "education": "Bachelor's (B.Tech)",
+      "certifications": [
+        "AWS Certified Solutions Architect",
+        "Certified Kubernetes Administrator (CKA)",
+        "HashiCorp Terraform Associate"
+      ],
+      "summary": "Strong Match (91.0%) for DevOps & AWS Security Specialist. Siddharth Rao brings 7 yrs experience, Bachelor's (B.Tech), and 8/8 required skills.",
+      "strengths": [
+        "Matches 100% of required core skills (8/8).",
+        "Bonus preferred skills: Cybersecurity, Monitoring, Python, Amazon S3.",
+        "Exceeds or meets experience bar (7.0 yrs vs 5 yrs required).",
+        "Holds verified certifications: AWS Certified Solutions Architect, Certified Kubernetes Administrator (CKA)."
+      ],
+      "gaps": [
+        "No major gaps identified against this job requisition."
+      ],
+      "resume_filename": "siddharth_rao_devops.txt",
+      "stored_filename": "",
+      "resume_hash": "986ac6273ddaf889",
+      "resume_text": "Siddharth Rao\nMumbai, India | siddharth.rao@example.com | +91 98190 33118\nSenior DevOps & Cloud Security Engineer with 7 years of AWS infrastructure experience.\nEducation: B.Tech in Electronics & Communication (2018)\nCertifications: AWS Certified Solutions Architect, Certified Kubernetes Administrator (CKA), HashiCorp Terraform Associate\nSkills: AWS, AWS IAM, Amazon EC2, Amazon S3, Amazon SNS, Docker, Kubernetes, Terraform, CI/CD, Linux, Cybersecurity, Monitoring, Python, Bash, Git\nExperience: Hardened production AWS accounts with strict IAM instance profiles, VPC policies, and automated CloudWatch/SNS incident alerting.",
+      "notes": "CKA + AWS SA certified with hands-on IAM least-privilege hardening.",
+      "source": "Portal Upload",
+      "created_at": "2026-12-17T18:10:00Z",
+      "updated_at": "2026-12-17T18:10:00Z"
+    },
+    {
+      "candidate_id": "CND-1009",
+      "full_name": "Devika Joshi",
+      "email": "devika.joshi@example.com",
+      "phone": "+91 98110 99204",
+      "location": "Delhi",
+      "job_id": "JOB-1004",
+      "job_title": "DevOps & AWS Security Specialist",
+      "status": "Rejected",
+      "match_score": 22.3,
+      "score_breakdown": {
+        "skills": 0.0,
+        "experience": 34.0,
+        "education": 92.0,
+        "keywords": 0.0
+      },
+      "matched_skills": [],
+      "missing_skills": [
+        "AWS",
+        "AWS IAM",
+        "Amazon EC2",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Linux",
+        "Terraform"
+      ],
+      "preferred_matched": [],
+      "extracted_skills": [
+        "JavaScript",
+        "React",
+        "HTML5",
+        "CSS3",
+        "Git",
+        "UI/UX Design"
+      ],
+      "experience_years": 2.0,
+      "education": "Bachelor's (BCA)",
+      "certifications": [],
+      "summary": "Low Match (22.3%) for DevOps & AWS Security Specialist. Devika Joshi brings 2 yrs experience, Bachelor's (BCA), and 0/8 required skills.",
+      "strengths": [
+        "Resume parsed cleanly and added to centralized talent pool."
+      ],
+      "gaps": [
+        "Missing required skills: AWS, AWS IAM, Amazon EC2, Docker, Kubernetes.",
+        "Below minimum experience (2.0 yrs vs 5 yrs required)."
+      ],
+      "resume_filename": "devika_joshi_resume.txt",
+      "stored_filename": "",
+      "resume_hash": "0bbbccb1f96f6533",
+      "resume_text": "Devika Joshi\nDelhi, India | devika.joshi@example.com | +91 98110 99204\nWeb Developer with 2 years experience in UI development and static websites.\nEducation: BCA, Delhi University (2023)\nSkills: HTML5, CSS3, JavaScript, React, Git, UI/UX Design\nExperience: Built responsive marketing pages and landing templates for small businesses.",
+      "notes": "Primarily frontend experience; lacks required Kubernetes, IAM, and Terraform depth.",
+      "source": "Portal Upload",
+      "created_at": "2026-12-20T09:05:00Z",
+      "updated_at": "2026-12-20T09:05:00Z"
+    },
+    {
+      "candidate_id": "CND-1010",
+      "full_name": "Meera Iyer",
+      "email": "meera.iyer@example.com",
+      "phone": "+91 98400 71290",
+      "location": "Chennai",
+      "job_id": "JOB-1002",
+      "job_title": "Applied ML & NLP Engineer",
+      "status": "New",
+      "match_score": 71.2,
+      "score_breakdown": {
+        "skills": 70.8,
+        "experience": 88.0,
+        "education": 92.0,
+        "keywords": 0.0
+      },
+      "matched_skills": [
+        "Python",
+        "Machine Learning",
+        "NLP",
+        "Scikit-learn",
+        "SQL"
+      ],
+      "missing_skills": [
+        "PyTorch"
+      ],
+      "preferred_matched": [
+        "AWS",
+        "Pandas"
+      ],
+      "extracted_skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Git",
+        "Machine Learning",
+        "NLP",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "Tableau"
+      ],
+      "experience_years": 3.0,
+      "education": "Master's (M.Sc)",
+      "certifications": [],
+      "summary": "Good Fit (71.2%) for Applied ML & NLP Engineer. Meera Iyer brings 3 yrs experience, Master's (M.Sc), and 5/6 required skills.",
+      "strengths": [
+        "Matches 5/6 required skills: Python, Machine Learning, NLP, Scikit-learn, SQL.",
+        "Bonus preferred skills: AWS, Pandas.",
+        "Exceeds or meets experience bar (3.0 yrs vs 3 yrs required)."
+      ],
+      "gaps": [
+        "Missing required skills: PyTorch."
+      ],
+      "resume_filename": "meera_iyer_data_ml.txt",
+      "stored_filename": "",
+      "resume_hash": "fc55389809edd5e4",
+      "resume_text": "Meera Iyer\nChennai, India | meera.iyer@example.com | +91 98400 71290\nData Scientist with 3 years experience in classification models, SQL analytics, and Python.\nEducation: M.Sc in Applied Statistics, IIT Madras (2022)\nSkills: Python, Machine Learning, Scikit-learn, Pandas, NumPy, SQL, NLP, Tableau, AWS, Git\nExperience: Built churn prediction and text-tagging pipelines for enterprise support teams.",
+      "notes": "Promising data science foundation; strong Pandas and SQL profile.",
+      "source": "Direct Upload",
+      "created_at": "2026-12-21T06:50:00Z",
+      "updated_at": "2026-12-21T06:50:00Z"
+    }
+  ],
+  "activity_logs": [
+    {
+      "log_id": "LOG-25A0959E",
+      "entity_id": "CND-1010",
+      "entity_type": "candidate",
+      "event_type": "RESUME_UPLOADED_AND_RANKED",
+      "event_timestamp": "2026-12-21T06:50:00Z",
+      "actor": "AI Resume Engine",
+      "message": "Parsed & ranked Meera Iyer for Applied ML & NLP Engineer — Match Score: 71.2%",
+      "metadata": {
+        "candidate_name": "Meera Iyer",
+        "job_id": "JOB-1002",
+        "job_title": "Applied ML & NLP Engineer",
+        "match_score": 71.2
+      },
+      "sns_message_id": "sim-3b2aca5d7985",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-C9F2F9DE",
+      "entity_id": "CND-1009",
+      "entity_type": "candidate",
+      "event_type": "RESUME_UPLOADED_AND_RANKED",
+      "event_timestamp": "2026-12-20T09:05:00Z",
+      "actor": "AI Resume Engine",
+      "message": "Parsed & ranked Devika Joshi for DevOps & AWS Security Specialist — Match Score: 22.3%",
+      "metadata": {
+        "candidate_name": "Devika Joshi",
+        "job_id": "JOB-1004",
+        "job_title": "DevOps & AWS Security Specialist",
+        "match_score": 22.3
+      },
+      "sns_message_id": "sim-11360c673b0f",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-C90DDC20",
+      "entity_id": "CND-1003",
+      "entity_type": "candidate",
+      "event_type": "RESUME_UPLOADED_AND_RANKED",
+      "event_timestamp": "2026-12-19T14:22:00Z",
+      "actor": "AI Resume Engine",
+      "message": "Parsed & ranked Karthik Nair for Senior Python Cloud Engineer — Match Score: 65.4%",
+      "metadata": {
+        "candidate_name": "Karthik Nair",
+        "job_id": "JOB-1001",
+        "job_title": "Senior Python Cloud Engineer",
+        "match_score": 65.4
+      },
+      "sns_message_id": "sim-1d6938e45d3d",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-FCDC7A94",
+      "entity_id": "CND-1006",
+      "entity_type": "sns",
+      "event_type": "CANDIDATE_SHORTLISTED",
+      "event_timestamp": "2026-12-18T11:15:05Z",
+      "actor": "Hiring Team",
+      "message": "SNS Alert: Neha Verma moved to 'Shortlisted' for Full-Stack Product Engineer (85.7% match).",
+      "metadata": {
+        "candidate_name": "Neha Verma",
+        "status": "Shortlisted",
+        "job_title": "Full-Stack Product Engineer"
+      },
+      "sns_message_id": "sim-8c987d8412fa",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-6FA899A1",
+      "entity_id": "CND-1006",
+      "entity_type": "candidate",
+      "event_type": "RESUME_UPLOADED_AND_RANKED",
+      "event_timestamp": "2026-12-18T11:15:00Z",
+      "actor": "AI Resume Engine",
+      "message": "Parsed & ranked Neha Verma for Full-Stack Product Engineer — Match Score: 85.7%",
+      "metadata": {
+        "candidate_name": "Neha Verma",
+        "job_id": "JOB-1003",
+        "job_title": "Full-Stack Product Engineer",
+        "match_score": 85.7
+      },
+      "sns_message_id": "sim-f82b1a693a47",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-3C77C621",
+      "entity_id": "CND-1008",
+      "entity_type": "sns",
+      "event_type": "CANDIDATE_SHORTLISTED",
+      "event_timestamp": "2026-12-17T18:10:05Z",
+      "actor": "Hiring Team",
+      "message": "SNS Alert: Siddharth Rao moved to 'Shortlisted' for DevOps & AWS Security Specialist (91.0% match).",
+      "metadata": {
+        "candidate_name": "Siddharth Rao",
+        "status": "Shortlisted",
+        "job_title": "DevOps & AWS Security Specialist"
+      },
+      "sns_message_id": "sim-55a4f6dc7133",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-11EBC567",
+      "entity_id": "CND-1008",
+      "entity_type": "candidate",
+      "event_type": "RESUME_UPLOADED_AND_RANKED",
+      "event_timestamp": "2026-12-17T18:10:00Z",
+      "actor": "AI Resume Engine",
+      "message": "Parsed & ranked Siddharth Rao for DevOps & AWS Security Specialist — Match Score: 91.0%",
+      "metadata": {
+        "candidate_name": "Siddharth Rao",
+        "job_id": "JOB-1004",
+        "job_title": "DevOps & AWS Security Specialist",
+        "match_score": 91.0
+      },
+      "sns_message_id": "sim-6b910ebbbe9a",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-F3F2ACD2",
+      "entity_id": "CND-1005",
+      "entity_type": "sns",
+      "event_type": "INTERVIEW_SCHEDULED",
+      "event_timestamp": "2026-12-17T09:50:05Z",
+      "actor": "Hiring Team",
+      "message": "SNS Alert: Vikram Desai moved to 'Interview' for Applied ML & NLP Engineer (82.6% match).",
+      "metadata": {
+        "candidate_name": "Vikram Desai",
+        "status": "Interview",
+        "job_title": "Applied ML & NLP Engineer"
+      },
+      "sns_message_id": "sim-c4cfd8765113",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-5320286F",
+      "entity_id": "CND-1005",
+      "entity_type": "candidate",
+      "event_type": "RESUME_UPLOADED_AND_RANKED",
+      "event_timestamp": "2026-12-17T09:50:00Z",
+      "actor": "AI Resume Engine",
+      "message": "Parsed & ranked Vikram Desai for Applied ML & NLP Engineer — Match Score: 82.6%",
+      "metadata": {
+        "candidate_name": "Vikram Desai",
+        "job_id": "JOB-1002",
+        "job_title": "Applied ML & NLP Engineer",
+        "match_score": 82.6
+      },
+      "sns_message_id": "sim-dad190c9be56",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-3A86742F",
+      "entity_id": "CND-1002",
+      "entity_type": "sns",
+      "event_type": "INTERVIEW_SCHEDULED",
+      "event_timestamp": "2026-12-16T07:40:05Z",
+      "actor": "Hiring Team",
+      "message": "SNS Alert: Rohan Kulkarni moved to 'Interview' for Senior Python Cloud Engineer (84.2% match).",
+      "metadata": {
+        "candidate_name": "Rohan Kulkarni",
+        "status": "Interview",
+        "job_title": "Senior Python Cloud Engineer"
+      },
+      "sns_message_id": "sim-3806d5084840",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-F4461D0A",
+      "entity_id": "CND-1002",
+      "entity_type": "candidate",
+      "event_type": "RESUME_UPLOADED_AND_RANKED",
+      "event_timestamp": "2026-12-16T07:40:00Z",
+      "actor": "AI Resume Engine",
+      "message": "Parsed & ranked Rohan Kulkarni for Senior Python Cloud Engineer — Match Score: 84.2%",
+      "metadata": {
+        "candidate_name": "Rohan Kulkarni",
+        "job_id": "JOB-1001",
+        "job_title": "Senior Python Cloud Engineer",
+        "match_score": 84.2
+      },
+      "sns_message_id": "sim-b71f84d8a7a9",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-F27E2023",
+      "entity_id": "CND-1004",
+      "entity_type": "sns",
+      "event_type": "CANDIDATE_SHORTLISTED",
+      "event_timestamp": "2026-12-15T16:05:05Z",
+      "actor": "Hiring Team",
+      "message": "SNS Alert: Priya Sharma moved to 'Shortlisted' for Applied ML & NLP Engineer (88.2% match).",
+      "metadata": {
+        "candidate_name": "Priya Sharma",
+        "status": "Shortlisted",
+        "job_title": "Applied ML & NLP Engineer"
+      },
+      "sns_message_id": "sim-e6a46eea5db4",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-7E09E21B",
+      "entity_id": "CND-1004",
+      "entity_type": "candidate",
+      "event_type": "RESUME_UPLOADED_AND_RANKED",
+      "event_timestamp": "2026-12-15T16:05:00Z",
+      "actor": "AI Resume Engine",
+      "message": "Parsed & ranked Priya Sharma for Applied ML & NLP Engineer — Match Score: 88.2%",
+      "metadata": {
+        "candidate_name": "Priya Sharma",
+        "job_id": "JOB-1002",
+        "job_title": "Applied ML & NLP Engineer",
+        "match_score": 88.2
+      },
+      "sns_message_id": "sim-de657312eb18",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-F408390D",
+      "entity_id": "CND-1001",
+      "entity_type": "sns",
+      "event_type": "CANDIDATE_SHORTLISTED",
+      "event_timestamp": "2026-12-15T10:12:05Z",
+      "actor": "Hiring Team",
+      "message": "SNS Alert: Aisha Patel moved to 'Shortlisted' for Senior Python Cloud Engineer (93.5% match).",
+      "metadata": {
+        "candidate_name": "Aisha Patel",
+        "status": "Shortlisted",
+        "job_title": "Senior Python Cloud Engineer"
+      },
+      "sns_message_id": "sim-97e8982849f5",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-7C7BE435",
+      "entity_id": "CND-1001",
+      "entity_type": "candidate",
+      "event_type": "RESUME_UPLOADED_AND_RANKED",
+      "event_timestamp": "2026-12-15T10:12:00Z",
+      "actor": "AI Resume Engine",
+      "message": "Parsed & ranked Aisha Patel for Senior Python Cloud Engineer — Match Score: 93.5%",
+      "metadata": {
+        "candidate_name": "Aisha Patel",
+        "job_id": "JOB-1001",
+        "job_title": "Senior Python Cloud Engineer",
+        "match_score": 93.5
+      },
+      "sns_message_id": "sim-4b8cacce0a1e",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-C8EEE04F",
+      "entity_id": "CND-1007",
+      "entity_type": "sns",
+      "event_type": "CANDIDATE_HIRED",
+      "event_timestamp": "2026-12-10T13:30:05Z",
+      "actor": "Hiring Team",
+      "message": "SNS Alert: Arjun Mehta moved to 'Hired' for Full-Stack Product Engineer (84.6% match).",
+      "metadata": {
+        "candidate_name": "Arjun Mehta",
+        "status": "Hired",
+        "job_title": "Full-Stack Product Engineer"
+      },
+      "sns_message_id": "sim-8f9b04d14417",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-B3443C3C",
+      "entity_id": "CND-1007",
+      "entity_type": "candidate",
+      "event_type": "RESUME_UPLOADED_AND_RANKED",
+      "event_timestamp": "2026-12-10T13:30:00Z",
+      "actor": "AI Resume Engine",
+      "message": "Parsed & ranked Arjun Mehta for Full-Stack Product Engineer — Match Score: 84.6%",
+      "metadata": {
+        "candidate_name": "Arjun Mehta",
+        "job_id": "JOB-1003",
+        "job_title": "Full-Stack Product Engineer",
+        "match_score": 84.6
+      },
+      "sns_message_id": "sim-ced7ec71bd97",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    },
+    {
+      "log_id": "LOG-093D3321",
+      "entity_id": "SYSTEM",
+      "entity_type": "job",
+      "event_type": "JOB_CREATED",
+      "event_timestamp": "2026-12-06T12:00:05Z",
+      "actor": "Recruiter Admin",
+      "message": "Published 4 active job requisitions to TalentRank AI screening queue.",
+      "metadata": {
+        "jobs_count": 4
+      },
+      "sns_message_id": "sim-973c6159bd91",
+      "delivery_mode": "SIMULATED_LOCAL",
+      "topic_arn": "arn:aws:sns:ap-south-1:LOCAL-DEMO:TalentRank-Alerts"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "TalentRankDynamoDBTablesAccess",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:BatchGetItem",
+        "dynamodb:DescribeTable",
+        "dynamodb:GetItem",
+        "dynamodb:PutItem",
+        "dynamodb:UpdateItem",
+        "dynamodb:DeleteItem",
+        "dynamodb:Query",
+        "dynamodb:Scan"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:ap-south-1:ACCOUNT_ID:table/ResumeRank_Jobs",
+        "arn:aws:dynamodb:ap-south-1:ACCOUNT_ID:table/ResumeRank_Candidates",
+        "arn:aws:dynamodb:ap-south-1:ACCOUNT_ID:table/ResumeRank_ActivityLogs"
+      ]
+    },
+    {
+      "Sid": "TalentRankSNSPublishAccess",
+      "Effect": "Allow",
+      "Action": [
+        "sns:Publish",
+        "sns:GetTopicAttributes"
+      ],
+      "Resource": "arn:aws:sns:ap-south-1:ACCOUNT_ID:TalentRank-Alerts"
+    }
+  ]
+}
