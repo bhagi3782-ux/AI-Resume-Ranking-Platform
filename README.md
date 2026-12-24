@@ -1,7 +1,7 @@
 # TalentRank AI — AI-Based Resume Ranking and Candidate Filtering Platform
 
 A full-stack, AWS-integrated recruiting platform built with **Python (Flask)**, **Boto3**, **Amazon DynamoDB**, **Amazon SNS**, **AWS IAM Roles / Instance Profiles**, and **Amazon EC2**.
-
+https://github.com/bhagi3782-ux/AI-Resume-Ranking-Platform/raw/refs/heads/main/AI-Resume.mp4
 ---
 
 ## 1. Project Overview
